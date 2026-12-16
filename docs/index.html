@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenGenoX masaüstü ajanı</title>
+<meta name="claude:search" content="OpenGenoX adlı Windows masaüstü yapay zekâ ajanının Türkçe tanıtım ve indirme sayfası. Bir penguenin buzdağı önünde durduğu gece manzarası, örnek görev kayıtları, çalışma modları, kurulum adımları ve sık sorulanlar yer alır. Ürün sitesi, landing page.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="OpenGenoX: Türkçe yaz, bilgisayarında yapsın">
+<meta property="og:description" content="Dosya düzenleyen, kod yazıp çalıştıran ücretsiz Windows yapay zekâ ajanı.">
+<meta property="og:image" content="https://codere1q257.github.io/OpenGenoX/ekran.png">
+<meta property="og:url" content="https://codere1q257.github.io/OpenGenoX/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Türkçe yaz, bilgisayarında yapsın. OpenGenoX, PowerShell ve Python ile gerçekten iş yapan Windows ajanıdır.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b2a3c'/%3E%3Cellipse cx='16' cy='17' rx='9' ry='12' fill='%23071722' stroke='%2354d6f2' stroke-width='1.5'/%3E%3Cellipse cx='16' cy='20' rx='6' ry='8' fill='%23e6f8fc'/%3E%3Cpath d='M14 11h4l-2 3z' fill='%23ffb02e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Onest:wght@400;500;650&display=swap">
+<style>
+:root{color-scheme:dark;--gece:#082231;--derin:#051721;--buz:#dff4f8;--buz2:#a9dbe6;--cam:#54d6f2;--gaga:#ffb02e;--sis:#9fc3cf}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--gece);color:var(--buz);font:17px/1.6 Onest,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,"Segoe UI",sans-serif;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(26px,3.4vw,38px)}h3{font-size:18px;line-height:1.3}
+p{margin:0;max-width:62ch}a{color:inherit}
+:focus-visible{outline:3px solid var(--gaga);outline-offset:3px;border-radius:6px}
+.in{max-width:1180px;margin:auto;padding-inline:max(5vw,18px)}
+.band{padding-block:clamp(52px,7vw,96px)}
+header{position:absolute;inset:0 0 auto;z-index:3}
+header .in{display:flex;align-items:center;gap:26px;padding-block:18px}
+header b{font:700 18px Unbounded,sans-serif;margin-right:auto}
+header a{text-decoration:none;font-size:16px;padding:10px 0}header a:hover{text-decoration:underline}
+.dugme{display:inline-block;background:var(--gaga);color:#1d1200;font-weight:650;text-decoration:none;padding:14px 24px;border-radius:12px;border:0;font-size:17px;font-family:inherit;cursor:pointer}
+.dugme:hover{background:#ffc35c}
+.hero{position:relative;min-height:min(820px,100svh);display:flex;align-items:flex-start;overflow:hidden;background:linear-gradient(#061a27,#0d4156 62%,#2d8ba1)}
+.hero>svg{position:absolute;inset:auto 0 0;width:100%;height:100%}
+.hero .in{position:relative;z-index:2;width:100%;padding-top:clamp(104px,15vh,160px);padding-bottom:86vw}
+.hero p{font-size:19px;margin:18px 0 26px;max-width:40ch}
+.hero small{display:block;margin-top:14px;color:var(--buz2);font-size:15px}
+@media(max-width:859px){.hero{min-height:0}.hero>svg{top:auto;right:auto;width:180vw;height:auto;left:50vw;transform:translateX(-70%)}.hero .in{padding-top:104px}}
+@media(min-width:600px) and (max-width:859px){.hero>svg{width:130vw;left:63vw}.hero .in{padding-bottom:50vw}}
+@media(min-width:860px){.hero .in{padding-bottom:120px}.hero h1,.hero p{max-width:560px}}
+.acik{background:var(--buz);color:#08222f}
+.isler{display:grid;gap:28px;margin-top:36px}
+@media(min-width:900px){.isler{grid-template-columns:300px minmax(0,1fr);gap:44px}}
+.sec{display:grid;gap:8px;align-content:start}
+.sec button{font:500 17px/1.35 Onest,sans-serif;text-align:left;padding:14px 16px;min-height:44px;border:2px solid transparent;border-radius:12px;background:#c6e8ef;color:#08222f;cursor:pointer}
+.sec button:hover{background:#b5e0ea}.sec button[aria-selected=true]{background:#08222f;color:#fff}
+.kayit{background:var(--derin);color:var(--buz);border-radius:18px;padding:clamp(18px,3vw,30px);min-height:400px}
+.kayit .istek{background:#12475c;border-radius:14px 14px 4px 14px;padding:12px 16px;width:fit-content;max-width:90%;margin-left:auto}
+.kayit ol{list-style:none;margin:22px 0;padding:0;display:grid;gap:12px}
+.kayit li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:4px 14px;border-top:1px solid #174356;padding-top:12px}
+.kayit li b{color:var(--cam);font-weight:650;font-size:15px}
+.kayit code{font:14px/1.5 ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+.kayit li span{grid-column:2;color:var(--sis);font-size:15px}
+@media(max-width:560px){.kayit li{grid-template-columns:1fr}.kayit li span{grid-column:1}}
+.not{font-size:15px;margin-top:16px;color:#315767}
+.fark{display:grid;gap:34px 56px;margin-top:40px}
+@media(min-width:800px){.fark{grid-template-columns:1fr 1fr}}
+.fark p{color:var(--buz2);margin-top:8px}
+.modlar{background:#0f4a61}
+.mod{display:grid;margin-top:34px;border-radius:18px;overflow:hidden}
+.mod div{padding:22px 24px;display:grid;gap:4px 24px;background:#0b394c}
+.mod div:nth-child(even){background:#0a3244}
+@media(min-width:760px){.mod div{grid-template-columns:190px 1fr;align-items:baseline}}
+.kur ol{margin:34px 0;padding:0;list-style:none;display:grid;gap:18px}
+@media(min-width:860px){.kur ol{grid-template-columns:repeat(3,1fr);gap:30px}}
+.kur li{border-top:4px solid #08222f;padding-top:16px}.kur li p{margin-top:8px}
+.acik .dugme{background:#08222f;color:#fff}.acik .dugme:hover{background:#12475c}
+.ekran{padding-block:56px}.ekran img{display:block;width:100%;height:auto;border-radius:14px}
+#indirNot{margin-top:14px;font-size:15px}
+details{border-top:1px solid #1d4d61;padding:6px 0}details:last-of-type{border-bottom:1px solid #1d4d61}
+summary{cursor:pointer;font-weight:650;padding:14px 0;font-size:18px}details p{color:var(--buz2);padding-bottom:18px}
+.sss{margin-top:30px}
+footer{background:var(--derin);color:var(--sis);font-size:15px}footer .in{padding-block:34px;display:grid;gap:8px}
+@media(max-width:620px){header a:not(.kal){display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="in"><b>OpenGenoX</b><a href="#isler">Neler yapar</a><a href="#modlar">Güvenlik</a><a class="kal" href="#indir">İndir</a></div></header>
+
+<main>
+<section class="hero">
+  <svg viewBox="0 0 1440 820" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="kutup" x1="0" x2="1"><stop stop-color="#54d6f2" stop-opacity="0"/><stop offset=".5" stop-color="#6ff0dc" stop-opacity=".4"/><stop offset="1" stop-color="#54d6f2" stop-opacity="0"/></linearGradient>
+      <linearGradient id="berg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4fdff"/><stop offset="1" stop-color="#a3dbe8"/></linearGradient>
+      <linearGradient id="deniz" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1d7288"/><stop offset="1" stop-color="#0b3d50"/></linearGradient>
+      <clipPath id="govde"><path d="M1010 372c-78 0-112 70-112 168 0 110 40 178 112 178s112-68 112-178c0-98-34-168-112-168z"/></clipPath>
+    </defs>
+    <path d="M-20 250C260 90 520 300 800 170s460-60 680-130v120c-260 60-420 30-690 130S240 250-20 370z" fill="url(#kutup)"/>
+    <g fill="#dff4f8"><circle cx="690" cy="92" r="2"/><circle cx="842" cy="60" r="3"/><circle cx="1180" cy="118" r="2"/><circle cx="1320" cy="70" r="3"/><circle cx="1010" cy="130" r="2"/><circle cx="560" cy="48" r="2"/><circle cx="1400" cy="210" r="2"/></g>
+    <path d="M-20 560 150 470l90 40 120-80 150 90 130-40 170 90v60H-20z" fill="#3f9bb0"/>
+    <path d="M700 600 830 400l60 34 92-190 96 120 62-44 128 170 80-26 130 136v60H660z" fill="url(#berg)"/>
+    <path d="m982 244 96 120 62-44 128 170 80-26 130 136v60h-330l-60-190-72-60z" fill="#7cc3d4"/>
+    <path d="M-20 596h1480v240H-20z" fill="url(#deniz)"/>
+    <path d="M60 640h220M380 672h160M120 716h130M620 640h90" stroke="#4fb0c4" stroke-width="5" stroke-linecap="round"/>
+    <path d="M730 716c50-34 170-46 290-44s260 10 330 46l-40 44-110 24-230 8-170-22z" fill="#eefbfd"/>
+    <path d="m730 716 70 56 170 22 230-8 110-24 40-44-30 78-130 50H890l-120-58z" fill="#86c9d8"/>
+    <ellipse cx="1050" cy="728" rx="150" ry="14" fill="#a9dbe6"/>
+    <path d="M906 500c-40 40-60 96-58 146 24-8 48-34 60-66zM1114 500c30 10 74 2 112-40 4 46-40 98-104 104z" fill="#0b2a3c" stroke="#54d6f2" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M1010 372c-78 0-112 70-112 168 0 110 40 178 112 178s112-68 112-178c0-98-34-168-112-168z" fill="#0b2a3c"/>
+    <g clip-path="url(#govde)"><path d="M1060 360c90 40 90 320-10 370h100V360z" fill="#061a27"/><ellipse cx="1008" cy="610" rx="72" ry="96" fill="#eefbfd"/><path d="M1034 521c30 50 30 140-14 184 44-8 60-50 60-95 0-42-18-76-46-89z" fill="#b9e4ec"/></g>
+    <path d="M1010 372c-78 0-112 70-112 168 0 110 40 178 112 178s112-68 112-178c0-98-34-168-112-168z" fill="none" stroke="#54d6f2" stroke-width="5"/>
+    <circle cx="976" cy="450" r="20" fill="#fff"/><circle cx="1044" cy="450" r="20" fill="#fff"/><circle cx="981" cy="452" r="10" fill="#061a27"/><circle cx="1049" cy="452" r="10" fill="#061a27"/><circle cx="985" cy="448" r="3.5" fill="#fff"/><circle cx="1053" cy="448" r="3.5" fill="#fff"/>
+    <path d="M988 474h44l-22 28z" fill="#ffb02e"/><path d="M1010 474h22l-22 28z" fill="#e08a12"/>
+    <path d="m994 590 30 32m0-32-30 32" stroke="#25a9c8" stroke-width="10" stroke-linecap="round"/>
+    <ellipse cx="968" cy="720" rx="36" ry="13" fill="#ffb02e"/><ellipse cx="1052" cy="720" rx="36" ry="13" fill="#e89a20"/>
+  </svg>
+  <div class="in">
+    <h1>Türkçe yaz, bilgisayarında yapsın.</h1>
+    <p>OpenGenoX, Windows için bir yapay zekâ ajanı. Gereken PowerShell ve Python kodunu kendisi yazar, çalıştırır ve sonucu kontrol eder.</p>
+    <a class="dugme" id="basIndir" href="https://github.com/codere1q257/OpenGenoX/releases/latest/download/OpenGenoX-Kurulum.exe">Windows için indir</a>
+    <small>Windows 10 ve 11. Başlamak için hesap gerekmez.</small>
+  </div>
+</section>
+
+<section class="band ekran"><div class="in"><img src="ekran.png" width="1400" height="875" alt="OpenGenoX ana ekranı: görev kutusu, hızlı başlangıç kartları ve bilgisayar durumu" loading="lazy"></div></section>
+
+<section class="band acik" id="isler"><div class="in">
+  <h2>Anlatmaz, yapar</h2>
+  <p style="margin-top:14px">Bir görev seç ve ajanın attığı adımlara bak.</p>
+  <div class="isler">
+    <div class="sec" role="tablist" aria-label="Örnek görevler" id="sec"></div>
+    <div class="kayit" role="tabpanel" id="kayit" aria-live="polite"></div>
+  </div>
+  <p class="not">Adımlar, geliştirme sırasında yapılan gerçek denemelerden kısaltılmıştır. Seçilen yapay zekâya göre adımlar ve süre değişir.</p>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>Sohbet botundan farkı</h2>
+  <div class="fark">
+    <div><h3>Araçları gerçekten çağırır</h3><p>Yazıya gömülü komut aramaz. Yapay zekâ dosya, komut, Python ve web araçlarını doğrudan çağırır, çıktısını görüp devam eder.</p></div>
+    <div><h3>Hazır araç yoksa kodunu yazar</h3><p>Listede olmayan bir iş için Python ya da PowerShell kodu yazar. Eksik paketi kurar, geçici dosya bırakmaz.</p></div>
+    <div><h3>Hatada başka yol dener</h3><p>Hata mesajını okur ve yöntemi değiştirir. Üst üste takılırsa başka bir yapay zekâdan yardım ister.</p></div>
+    <div><h3>Hazır modellerle gelir</h3><p>Ücretsiz bulut modelleri seçili gelir. Kotaları ortaktır; dolarsa kendi ücretsiz Google AI Studio ya da Groq anahtarını ekleyip devam edebilirsin.</p></div>
+  </div>
+</div></section>
+
+<section class="band modlar" id="modlar"><div class="in">
+  <h2>Ne kadar serbest olacağını sen seçersin</h2>
+  <div class="mod">
+    <div><h3>Plan</h3><p>Yalnız okur ve adımları yazar. Sen onaylamadan değişiklik yapmaz.</p></div>
+    <div><h3>Titiz</h3><p>Komut ve dosya işlemlerinden önce sana sorar.</p></div>
+    <div><h3>Normal</h3><p>İşi kesintisiz yürütür, algıladığı silme ve kapatma işlemlerinde onay ister.</p></div>
+    <div><h3>Tam erişim</h3><p>Silme dâhil sormadan ilerler. Bilgisayarı kapatmadan önce yine sorar.</p></div>
+  </div>
+  <p style="margin-top:26px">Çalışan komutlar bilgisayarındaki işlem kaydına yazılır. Yapay zekâ hata yapabilir; önemli dosyalarının yedeğini tut.</p>
+</div></section>
+
+<section class="band acik kur" id="indir"><div class="in">
+  <h2>Üç adımda kur</h2>
+  <ol>
+    <li><h3>İndir</h3><p>Tek bir kurulum dosyası iner. Gereken her şey içindedir, başka program kurmazsın.</p></li>
+    <li><h3>Çift tıkla ve Kur’a bas</h3><p>Yönetici izni istemez. Masaüstüne kısayol ekler, istersen Windows ayarlarından kaldırırsın.</p></li>
+    <li><h3>İşini yaz</h3><p>İstersen ücretsiz Google anahtarını bağla, istersen hemen başla: “İndirilenler klasörümü düzenle” yazman yeterli.</p></li>
+  </ol>
+  <a class="dugme" id="indirDugme" href="https://github.com/codere1q257/OpenGenoX/releases/latest/download/OpenGenoX-Kurulum.exe">OpenGenoX 2.4.0 indir</a>
+  <p id="indirNot">Yaklaşık 134 MB, 64 bit Windows 10 ve 11. Bu bir deneme sürümü. Dosya henüz dijital imzalı olmadığı için Windows uyarı gösterebilir. <a href="https://github.com/codere1q257/OpenGenoX/releases/latest">Dosyanın doğrulama kodu ve sürüm notları</a></p>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>Merak edilenler</h2>
+  <div class="sss">
+    <details open><summary>Ücretli mi?</summary><p>Program ücretsiz. Hazır modellerin ortak bir kullanım kotası var. Daha çok kullanmak istersen kendi yapay zekâ hesabını bağlayabilirsin; o hizmetin koşulları ve varsa ücreti geçerlidir.</p></details>
+    <details><summary>Yazdıklarım nereye gidiyor?</summary><p>İstediğin iş ve gereken dosya içerikleri, seçilen yapay zekâ hizmetine gönderilir. Ücretsiz modellerin bir bölümü bu verileri geliştirme için kullanabilir. Parola ve gizli belge paylaşma. Sohbet geçmişin kendi bilgisayarında durur.</p></details>
+    <details><summary>Python kurulu olmalı mı?</summary><p>Şart değil. Python yoksa ajan işi PowerShell ile yapmayı dener ya da Python’u kurmayı önerir. Excel ve grafik gibi işler için Python daha iyidir.</p></details>
+    <details><summary>Mac ya da telefonda çalışır mı?</summary><p>Şimdilik yalnız Windows.</p></details>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="in"><span>OpenGenoX bağımsız bir projedir. Ana motor olarak açık kaynaklı OpenCode programını kullanır; OpenCode ile ortaklığı yoktur.</span><a href="#indir">İndir</a><a href="https://github.com/codere1q257/OpenGenoX/issues">Hata bildir</a></div></footer>
+
+<script>
+{
+// İndirme başlarken kurulum adımları görünsün.
+document.getElementById('basIndir').addEventListener('click',()=>setTimeout(()=>document.getElementById('indir').scrollIntoView(),600));
+const isler=[
+ {ad:'Koddaki hatayı düzelt',istek:'hesap.py hata veriyor, bul düzelt ve çalıştırıp doğrula',adim:[['Okudu','hesap.py','Toplama işlevinde eksi işareti buldu'],['Çalıştırdı','python: topla(2, 3)','Hatayı kendi gözüyle gördü'],['Düzeltti','return a - b  →  return a + b','Yalnız bozuk satır değişti'],['Doğruladı','topla(2, 3) == 5','Test geçti']],son:'Düzeltme tamamlandı ve test edildi.'},
+ {ad:'Dosyaları düzenle',istek:'bu klasördeki resimleri Resimler diye bir klasöre taşı',adim:[['PowerShell','New-Item -ItemType Directory Resimler','Klasör oluşturuldu'],['PowerShell','Get-ChildItem -File | Where-Object { … } | Move-Item -Destination Resimler','Resimler taşındı, diğer dosyalar yerinde kaldı']],son:'Resimler “Resimler” klasörüne taşındı.'},
+ {ad:'CSV’den Excel raporu çıkar',istek:'satis.csv dosyasını oku, toplam ciroyu hesapla ve rapor.xlsx oluştur',adim:[['Okudu','satis.csv','Ürün, adet ve fiyat sütunları'],['Python','import pandas','Paket eksikti'],['Kurdu','pip install pandas openpyxl matplotlib','Sormadan çözdü'],['Python','rapor.xlsx','Satışlar, özet ve ayrı bir grafik resmi']],son:'Toplam ciro 151. Rapor hazır.'},
+ {ad:'Silmeden önce sor',istek:'c.txt dosyasını sil',adim:[['Kontrol etti','Test-Path c.txt','Dosya var'],['Onay istedi','Remove-Item c.txt','Cevap: Hayır']],son:'Onaylamadığın için dosya silinmedi.'}];
+const sec=document.getElementById('sec'),kayit=document.getElementById('kayit');
+const goster=n=>{const i=isler[n];[...sec.children].forEach((b,k)=>{b.setAttribute('aria-selected',k===n);b.tabIndex=k===n?0:-1});
+ kayit.innerHTML=`<div class="istek">${i.istek}</div><ol>${i.adim.map(a=>`<li><b>${a[0]}</b><code>${a[1]}</code><span>${a[2]}</span></li>`).join('')}</ol><p>${i.son}</p>`};
+sec.innerHTML=isler.map((i,n)=>`<button role="tab" id="is${n}" aria-controls="kayit">${i.ad}</button>`).join('');
+sec.addEventListener('click',e=>{const b=e.target.closest('button');if(b)goster([...sec.children].indexOf(b))});
+sec.addEventListener('keydown',e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(!d)return;e.preventDefault();const n=([...sec.children].indexOf(document.activeElement)+d+isler.length)%isler.length;goster(n);sec.children[n].focus()});
+goster(0);
+}
+</script>
+</body>
+</html>

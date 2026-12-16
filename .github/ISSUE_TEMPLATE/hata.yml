@@ -1,0 +1,18 @@
+name: Hata bildir
+description: Bir şey çalışmadıysa anlat
+title: "[Hata] "
+body:
+  - type: markdown
+    attributes:
+      value: "Burası herkese açıktır. Parola, anahtar ya da kişisel dosya içeriği yazma."
+  - type: textarea
+    id: sonuc
+    attributes:
+      label: Ne yaptın ve ne oldu?
+    validations:
+      required: true
+  - type: textarea
+    id: teknik
+    attributes:
+      label: Teknik bilgi
+      description: Programdaki "Hata bildir" düğmesi burayı kendisi doldurur. Elle açtıysan sürümü ve kullandığın yapay zekâyı yaz.
