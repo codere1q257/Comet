@@ -10,6 +10,8 @@
 
 ![OpenGenoX ana ekranı](docs/ekran.png)
 
+![Siber güvenlik ajanı](docs/siber.png)
+
 ## Kurulum
 
 1. `OpenGenoX-Kurulum.exe` dosyasını indir ve çift tıkla.
@@ -28,6 +30,16 @@ Get-FileHash .\OpenGenoX-Kurulum.exe
 - "hesap.py hata veriyor, bul, düzelt ve çalıştırıp doğrula"
 - "satis.csv dosyasından Excel raporu çıkar"
 
+**Siber güvenlik ajanı:** üstteki düğmeyi kaydır, siyah arayüzlü ayrı bir ajana geç. Şüpheli dosyayı, sahte mesajı, ağını, tarayıcı eklentilerini ve kodundaki açıkları inceler; sonucu ikonlu ekranlarla gösterir. Sohbetleri ayrıdır. Savunma ve öğrenme içindir, başkasının hesabına ya da cihazına izinsiz girmeye yardım etmez.
+
+Siber ajanın **Tarama** ekranı bilgisayarının 15 ayarına bakar (virüs koruması, güvenlik duvarı, açık kapılar, açılış programları gibi) ve düzeltmek için yardım eder. Tarama hiçbir şeyi değiştirmez ve virüs programının yerine geçmez.
+
+**Telefondan görev ver:** **Telefon** ekranından bağla, karekodu okut, dışarıdayken yaz. Bilgisayarın açıksa işi yapar, sonucu telefonuna yollar. GitHub hesabındaki gizli bir depo üzerinden çalışır, ücretsizdir.
+
+**Yaptığını yayınla:** "Bu oyunu internette yayınla" de; onaylarsan herkesin açabileceği bir bağlantı verir. Bunun için de GitHub hesabı gerekir.
+
+**Resimli ekranlar ve ses:** Yanıtlar resimli ekranlarla gelir, sıradaki adımı tıklayıp seçersin. Hoparlör düğmesi yanıtları sesli okur, mikrofonla konuşarak görev verirsin.
+
 Kutunun altından yapay zekâyı kendin seçebilir ya da seçimi ona bırakabilirsin.
 
 ## Ne kadar serbest?
@@ -43,7 +55,11 @@ Kutunun altından yapay zekâyı kendin seçebilir ya da seçimi ona bırakabili
 
 - **Kota:** Hazır ücretsiz modeller ortak bir kota kullanır ve dolabilir. Kendi ücretsiz Google anahtarınla kendi sınırını kullanırsın.
 - **Gizlilik:** İsteğin ve gereken dosya içerikleri seçilen yapay zekâ hizmetine gider. Ücretsiz hizmetler bunları geliştirme için kullanabilir. Parola ya da gizli belge paylaşma.
+- **Resimler:** Ekranlardaki fotoğraflar Wikipedia ve Openverse'ten gelir; oraya yalnız konunun adı gider.
+- **Mikrofon:** Konuşman yazıya çevrilirken tarayıcının ses hizmetine (Google ya da Microsoft) gider.
+- **Telefon bağlantısı:** GitHub hesabına girebilen kişi bilgisayarına görev verebilir. İki adımlı doğrulamayı aç.
 - **Python:** Yoksa PowerShell kullanır. Excel ve grafik işlerinde Python kurulu olması daha iyi sonuç verir.
+- **Güncelleme:** Program yeni sürümü GitHub'dan denetler. Yeni sürüm varsa sol altta bir düğme çıkar; basmadan hiçbir şey indirilmez. Görevlerin ve bağladığın hesaplar kalır.
 - **Kaldırma:** Windows Ayarlar → Uygulamalar → OpenGenoX.
 
 ## Hata mı buldun?

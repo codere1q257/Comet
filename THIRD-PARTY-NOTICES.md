@@ -45,7 +45,7 @@ SOFTWARE.
 
 ## İkonlar ve resimler
 
-- **Lucide** (ISC, Copyright (c) 2026 Lucide Icons and Contributors): `public/icons.js` içindeki arayüz ikonları. https://lucide.dev/license
+- **Lucide** (ISC, Copyright (c) 2026 Lucide Icons and Contributors): `public/icons.js` ve `public/ikonlar.js` içindeki arayüz ikonları. https://lucide.dev/license
 - **Simple Icons** (CC0 1.0): `public/icons.js` içindeki hizmet işaretleri. Markalar sahiplerine aittir; yalnız hangi hizmetin çalıştığını gösterir.
 - **Fluent Emoji** (MIT, Copyright (c) Microsoft Corporation): `public/img` içindeki 3D resimler. https://github.com/microsoft/fluentui-emoji
 - **Pollinations** (MIT): yalnız çevrim içi hizmeti kullanılır, kodu eklenmemiştir. https://github.com/pollinations/pollinations
@@ -56,3 +56,9 @@ ISC izni: Permission to use, copy, modify, and/or distribute this software for a
 
 Kodları eklenmemiştir, yalnız herkese açık adresleri kullanılır: FLUX.1 schnell (Black Forest Labs, Apache 2.0; Hugging Face alanı),
 Open-Meteo (CC BY 4.0), ExchangeRate-API, USGS, Nager.Date, Vikipedi (CC BY-SA 4.0), TheMealDB, Open Library, Radio Browser, Openverse.
+
+## qrcode-generator 2.0.4 (public/qr.js)
+
+Copyright (c) 2009 Kazuhiko Arase. MIT License. https://github.com/kazuhikoarase/qrcode-generator
+
+The word "QR Code" is a registered trademark of DENSO WAVE INCORPORATED.
