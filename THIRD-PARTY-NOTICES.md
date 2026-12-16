@@ -62,3 +62,12 @@ Open-Meteo (CC BY 4.0), ExchangeRate-API, USGS, Nager.Date, Vikipedi (CC BY-SA 4
 Copyright (c) 2009 Kazuhiko Arase. MIT License. https://github.com/kazuhikoarase/qrcode-generator
 
 The word "QR Code" is a registered trademark of DENSO WAVE INCORPORATED.
+
+## OpenStreetMap
+
+Map data and tiles © OpenStreetMap contributors, Open Database License (ODbL). https://www.openstreetmap.org/copyright
+Place search: Nominatim and Photon (komoot), both based on OpenStreetMap data.
+
+## instagrapi
+
+MIT License. Yalnız Instagram bağlanırsa kullanıcının bilgisayarına PyPI'den kurulur; pakette bulunmaz. https://github.com/subzeroid/instagrapi
