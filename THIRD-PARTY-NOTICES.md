@@ -77,3 +77,8 @@ MIT License. Yalnız Instagram bağlanırsa kullanıcının bilgisayarına PyPI'
 Kaynak: https://huggingface.co/Supertone/supertonic-3 (OpenRAIL-M lisansı)
 
 Doğal ses isteğe bağlıdır. Kullanıcı istediğinde kendi bilgisayarına indirilir; OpenGenoX ile dağıtılmaz.
+
+## ZXing
+
+Apache License 2.0. Android uygulamasında QR kodu okur. Copyright ZXing authors. https://github.com/zxing/zxing
+Lisans metni: https://www.apache.org/licenses/LICENSE-2.0

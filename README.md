@@ -4,7 +4,7 @@
 
 **Yaz ya da söyle, bilgisayarında yapsın.** Comet, Windows için bir yapay zekâ ajanı. Gereken PowerShell ve Python kodunu kendisi yazar, çalıştırır, hata alırsa başka yol dener ve sonucu kontrol eder.
 
-### [Windows için indir](https://github.com/codere1q257/OpenGenoX/releases/latest/download/OpenGenoX-Kurulum.exe) · [Tanıtım sitesi](https://codere1q257.github.io/OpenGenoX/)
+### [Windows için indir](https://github.com/codere1q257/OpenGenoX/releases/latest/download/OpenGenoX-Kurulum.exe) · [Android için indir](https://codere1q257.github.io/OpenGenoX/telefon/) · [Tanıtım sitesi](https://codere1q257.github.io/OpenGenoX/)
 
 > Bu bir **deneme sürümüdür**. Yapay zekâ hata yapabilir. Önemli dosyalarının yedeğini al ve ilk denemelerde Tam yetki modunu kullanma.
 
@@ -47,7 +47,7 @@ comet
 
 İçeride `/model`, `/mod`, `/gecici`, `/klasor`, `/kopyala`, `/ekran`. Betikte: `echo metin | comet "bunu özetle"`.
 
-**Telefondan görev.** Karekodu okut, dışarıdayken yaz. GitHub hesabındaki gizli bir depo üzerinden çalışır.
+**Telefon uygulaması.** [Comet.apk](https://codere1q257.github.io/OpenGenoX/telefon/) dosyasını Android telefonuna kur, bilgisayarda Ayarlar > Telefon bölümündeki karekodu uygulamadan okut ve bilgisayardan onayla. Telefondan yazar ya da konuşursun, riskli adımları telefondan onaylarsın; ekranı görme, ses, müzik, kilit, kapatma ve dosya yollama da var. Yalnız aynı Wi-Fi'da çalışır, aradaki her şey şifrelidir. Android 8 ve üstü.
 
 ## Yapay zekâlar
 

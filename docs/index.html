@@ -42,6 +42,8 @@ h1 { font-size: clamp(52px, 8.6vw, 118px); font-weight: 700; letter-spacing: -.0
 .ilk p { max-width: 45ch; margin: 26px 0 32px; font-size: 19px; color: #dcdcdc; }
 .dugme { display: inline-flex; align-items: center; min-height: 58px; padding: 0 32px; border-radius: 4px; background: var(--ates); color: #000; font: 700 20px var(--din); text-decoration: none; }
 .dugme:hover { background: var(--ates2); }
+.ikinci { background: #1c1c1c; color: #fff; margin-left: 10px; } .ikinci:hover { background: #2c2c2c; }
+.tel { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; } .tel img { border: 1px solid var(--cizgi); border-radius: 14px; }
 .ilk small { display: block; margin-top: 14px; font-size: 15px; color: var(--soluk); }
 
 section.band { padding: clamp(72px, 10vw, 128px) 0; }
@@ -100,20 +102,20 @@ footer .in { display: flex; flex-wrap: wrap; gap: 10px 28px; } footer span { fle
   .yetki { grid-template-columns: 1fr 1fr; } .yetki div:nth-child(3) { border-left: 0; padding-left: 0; }
   .kur ol { grid-template-columns: minmax(0, 1fr); gap: 24px; }
 }
-@media (max-width: 520px) { .yetki { grid-template-columns: 1fr; } .yetki div + div { border-left: 0; padding-left: 0; } .dugme { width: 100%; justify-content: center; } }
+@media (max-width: 520px) { .yetki { grid-template-columns: 1fr; } .yetki div + div { border-left: 0; padding-left: 0; } .dugme { width: 100%; justify-content: center; } .ikinci { margin: 12px 0 0; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 </head>
 <body>
-<header><div class="in"><b>Comet</b><a href="#isler">Ne yapar</a><a href="#terminal">Terminal</a><a href="#yetki">Güvenlik</a><a href="#indir">İndir</a></div></header>
+<header><div class="in"><b>Comet</b><a href="#isler">Ne yapar</a><a href="#terminal">Terminal</a><a href="#telefon">Telefon</a><a href="#yetki">Güvenlik</a><a href="#indir">İndir</a></div></header>
 <main>
 <section class="ilk">
   <div id="comet"></div>
   <div class="in">
     <h1>Yaz. Bilgisayarında yapsın.</h1>
     <p>Comet, Windows için bir yapay zekâ ajanı. Gereken PowerShell ve Python kodunu kendisi yazar, çalıştırır, hata alırsa düzeltir.</p>
-    <a class="dugme" href="https://github.com/codere1q257/OpenGenoX/releases/latest/download/OpenGenoX-Kurulum.exe">Windows için indir</a>
-    <small>Ücretsiz. Windows 10 ve 11. Başlamak için hesap gerekmez.</small>
+    <a class="dugme" href="https://github.com/codere1q257/OpenGenoX/releases/latest/download/OpenGenoX-Kurulum.exe">Windows için indir</a> <a class="dugme ikinci" href="telefon/">Android için indir</a>
+    <small>Ücretsiz. Windows 10 ve 11. Başlamak için hesap gerekmez. Android uygulaması bilgisayardaki Comet’e bağlanır.</small>
   </div>
 </section>
 
@@ -154,7 +156,22 @@ footer .in { display: flex; flex-wrap: wrap; gap: 10px 28px; } footer span { fle
   <img src="canli.png" width="1440" height="880" style="border:1px solid var(--cizgi);border-radius:8px" alt="Canlı konuşma ekranı: büyük Comet ve konuşmayı başlat düğmesi" loading="lazy">
 </div></section>
 
-<section class="band" id="yetki"><div class="in">
+<section class="band" id="telefon"><div class="in iki">
+  <div>
+    <h2>Telefondan yönet</h2>
+    <p class="ust">Koltuktan yaz ya da konuş, iş bilgisayarında yapılsın. Aynı Wi-Fi’da çalışır, aradaki her şey şifrelidir.</p>
+    <ul class="liste">
+      <li><b>Karekodla bağlanır</b>Kodu Comet uygulamasından okut, bilgisayardan onayla.</li>
+      <li><b>Onay telefonuna gelir</b>Riskli adımda “Evet, yap” ya da “Hayır” dersin.</li>
+      <li><b>Ekranı gör, sesi ve müziği yönet</b>Kilitleme ve kapatma düğmeleri de orada.</li>
+      <li><b>Dosya yolla</b>Fotoğraf ve belgelerin bilgisayarına düşer.</li>
+    </ul>
+    <p style="margin-top:28px"><a class="dugme" href="telefon/">Android için indir</a></p>
+  </div>
+  <div class="tel"><img src="telefon/soru.png" width="780" height="1600" alt="Telefonda Comet, dosya silmeden önce onay istiyor" loading="lazy"><img src="telefon/kumanda.png" width="780" height="1600" alt="Telefondaki kumanda düğmeleri" loading="lazy"></div>
+</div></section>
+
+<section class="band" id="yetki" style="background:#080808"><div class="in">
   <h2>Ne kadar serbest olacağı sende</h2>
   <p class="ust">Comet kodu çalıştırmadan önce okur. Silme, ayar değiştirme, program kurma ve senin adına gönderme gibi adımları tanıyınca durup sorar.</p>
   <div class="yetki">
@@ -173,7 +190,7 @@ footer .in { display: flex; flex-wrap: wrap; gap: 10px 28px; } footer span { fle
     <li><h3>Çift tıkla, Kur’a bas</h3><p>Yönetici izni istemez, masaüstüne kısayol ekler.</p></li>
     <li><h3>Yaz</h3><p>“Bilgisayarım neden yavaş? Ölç, düzelt” iyi bir başlangıç.</p></li>
   </ol>
-  <a class="dugme" href="https://github.com/codere1q257/OpenGenoX/releases/latest/download/OpenGenoX-Kurulum.exe">Sürüm 3.1.0’ı indir</a>
+  <a class="dugme" href="https://github.com/codere1q257/OpenGenoX/releases/latest/download/OpenGenoX-Kurulum.exe">Sürüm 3.2.0’ı indir</a>
   <p class="not">Yaklaşık 133 MB, 64 bit Windows 10 ve 11. Bu bir deneme sürümü. Dosya dijital imzalı olmadığı için Windows uyarı gösterebilir. <a href="https://github.com/codere1q257/OpenGenoX/releases/latest">Doğrulama kodu ve sürüm notları</a></p>
 </div></section>
 
