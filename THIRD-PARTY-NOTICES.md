@@ -45,7 +45,7 @@ SOFTWARE.
 
 ## İkonlar ve resimler
 
-- **Lucide** (ISC, Copyright (c) 2026 Lucide Icons and Contributors): `public/icons.js` ve `public/ikonlar.js` içindeki arayüz ikonları. https://lucide.dev/license
+- **Lucide** (ISC, Copyright (c) 2026 Lucide Icons and Contributors): `public/ikon.js` içindeki arayüz ikonları. https://lucide.dev/license
 - **Simple Icons** (CC0 1.0): `public/icons.js` içindeki hizmet işaretleri. Markalar sahiplerine aittir; yalnız hangi hizmetin çalıştığını gösterir.
 - **Fluent Emoji** (MIT, Copyright (c) Microsoft Corporation): `public/img` içindeki 3D resimler. https://github.com/microsoft/fluentui-emoji
 - **Pollinations** (MIT): yalnız çevrim içi hizmeti kullanılır, kodu eklenmemiştir. https://github.com/pollinations/pollinations
@@ -62,3 +62,18 @@ Open-Meteo (CC BY 4.0), ExchangeRate-API, USGS, Nager.Date, Vikipedi (CC BY-SA 4
 Copyright (c) 2009 Kazuhiko Arase. MIT License. https://github.com/kazuhikoarase/qrcode-generator
 
 The word "QR Code" is a registered trademark of DENSO WAVE INCORPORATED.
+
+## OpenStreetMap
+
+Map data and tiles © OpenStreetMap contributors, Open Database License (ODbL). https://www.openstreetmap.org/copyright
+Place search: Nominatim and Photon (komoot), both based on OpenStreetMap data.
+
+## instagrapi
+
+MIT License. Yalnız Instagram bağlanırsa kullanıcının bilgisayarına PyPI'den kurulur; pakette bulunmaz. https://github.com/subzeroid/instagrapi
+
+## Supertonic 3
+
+Kaynak: https://huggingface.co/Supertone/supertonic-3 (OpenRAIL-M lisansı)
+
+Doğal ses isteğe bağlıdır. Kullanıcı istediğinde kendi bilgisayarına indirilir; OpenGenoX ile dağıtılmaz.

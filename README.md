@@ -1,24 +1,22 @@
-<p align="center"><img src="docs/logo.png" alt="OpenGenoX" width="120"></p>
+<p align="center"><img src="docs/logo.png" alt="Comet" width="120"></p>
 
-# OpenGenoX
+# Comet · OpenGenoX
 
-**Türkçe yaz, bilgisayarında yapsın.** OpenGenoX, Windows için bir yapay zekâ ajanı. Dosya düzenler, kod yazıp çalıştırır, tarayıcı kullanır ve yaptığı işi kontrol eder.
+**Yaz ya da söyle, bilgisayarında yapsın.** Comet, Windows için bir yapay zekâ ajanı. Gereken PowerShell ve Python kodunu kendisi yazar, çalıştırır, hata alırsa başka yol dener ve sonucu kontrol eder.
 
 ### [Windows için indir](https://github.com/codere1q257/OpenGenoX/releases/latest/download/OpenGenoX-Kurulum.exe) · [Tanıtım sitesi](https://codere1q257.github.io/OpenGenoX/)
 
-> Bu bir **deneme sürümüdür**. Yapay zekâ hata yapabilir. Önemli dosyalarının yedeğini al ve ilk denemelerde Tam erişim modunu kullanma.
+> Bu bir **deneme sürümüdür**. Yapay zekâ hata yapabilir. Önemli dosyalarının yedeğini al ve ilk denemelerde Tam yetki modunu kullanma.
 
-![OpenGenoX ana ekranı](docs/ekran.png)
-
-![Siber güvenlik ajanı](docs/siber.png)
+![Comet ana ekranı](docs/ekran.png)
 
 ## Kurulum
 
 1. `OpenGenoX-Kurulum.exe` dosyasını indir ve çift tıkla.
-2. **Kur** düğmesine bas. Node.js ya da başka bir program gerekmez, yönetici izni istenmez.
-3. Açılan ekranda istersen ücretsiz Google anahtarını bağla, istersen hemen başla.
+2. **Kur** düğmesine bas. Başka program gerekmez, yönetici izni istenmez.
+3. İşini yaz.
 
-Dosya dijital imzalı değil, bu yüzden Windows "bilinmeyen yayımcı" uyarısı gösterebilir. Dosyayı yalnız bu sayfadan indir. Doğrulama kodu (SHA-256) sürüm sayfasında yazıyor; kendi dosyanla karşılaştırmak için:
+Dosya dijital imzalı değil, bu yüzden Windows "bilinmeyen yayımcı" uyarısı gösterebilir. Yalnız bu sayfadan indir. Doğrulama kodu (SHA-256) sürüm sayfasında yazıyor:
 
 ```powershell
 Get-FileHash .\OpenGenoX-Kurulum.exe
@@ -26,48 +24,48 @@ Get-FileHash .\OpenGenoX-Kurulum.exe
 
 ## Neler yapar?
 
-- "Bu klasördeki resimleri ayrı klasöre taşı"
-- "hesap.py hata veriyor, bul, düzelt ve çalıştırıp doğrula"
-- "satis.csv dosyasından Excel raporu çıkar"
+- "Bilgisayarım neden yavaş? Ölç, nedenini bul, düzelt"
+- "Bana sıfırdan oynanabilir bir oyun yap ve aç"
+- "Instagram'ıma gir, son mesajlarımı özetle"
+- "Bu klasörü türlerine göre düzenle, önce planı göster"
 
-**Siber güvenlik ajanı:** üstteki düğmeyi kaydır, siyah arayüzlü ayrı bir ajana geç. Şüpheli dosyayı, sahte mesajı, ağını, tarayıcı eklentilerini ve kodundaki açıkları inceler; sonucu ikonlu ekranlarla gösterir. Sohbetleri ayrıdır. Savunma ve öğrenme içindir, başkasının hesabına ya da cihazına izinsiz girmeye yardım etmez.
+**Hazır aracı yoktur.** Elinde hep açık duran bir PowerShell ve bir Python oturumu vardır; işi kodla çözer.
 
-Siber ajanın **Tarama** ekranı bilgisayarının 15 ayarına bakar (virüs koruması, güvenlik duvarı, açık kapılar, açılış programları gibi) ve düzeltmek için yardım eder. Tarama hiçbir şeyi değiştirmez ve virüs programının yerine geçmez.
+**Yüzen Comet.** Ekranın köşesinde durur, fareyi izler. Tıkla ve yaz, dosya ya da görsel sürükleyip bırak. `Alt + Space` küçük pencereyi her yerden açar. İş bitince Windows bildirimi gelir. Tam ekran programlarda gizlenir.
 
-**Telefondan görev ver:** **Telefon** ekranından bağla, karekodu okut, dışarıdayken yaz. Bilgisayarın açıksa işi yapar, sonucu telefonuna yollar. GitHub hesabındaki gizli bir depo üzerinden çalışır, ücretsizdir.
+![Yüzen Comet](docs/yuzen.png)
 
-**Yaptığını yayınla:** "Bu oyunu internette yayınla" de; onaylarsan herkesin açabileceği bir bağlantı verir. Bunun için de GitHub hesabı gerekir.
+**Canlı konuş.** Sesli sohbet; konuşurken iş de yapar. Ücretsiz Google anahtarı bağlarsan Gemini'nin kendi canlı sesiyle konuşur ve istersen ekranını görür.
 
-**Resimli ekranlar ve ses:** Yanıtlar resimli ekranlarla gelir, sıradaki adımı tıklayıp seçersin. Hoparlör düğmesi yanıtları sesli okur, mikrofonla konuşarak görev verirsin.
+**Geçici sohbet.** Bilgisayarında kaydedilmeyen sohbet.
 
-Kutunun altından yapay zekâyı kendin seçebilir ya da seçimi ona bırakabilirsin.
+**Terminal.** Ayarlar'dan aç, sonra herhangi bir terminalde:
 
-## Ne kadar serbest?
+```powershell
+comet
+```
 
-| Mod | Ne yapar |
+İçeride `/model`, `/mod`, `/gecici`, `/klasor`, `/kopyala`, `/ekran`. Betikte: `echo metin | comet "bunu özetle"`.
+
+**Telefondan görev.** Karekodu okut, dışarıdayken yaz. GitHub hesabındaki gizli bir depo üzerinden çalışır.
+
+## Yapay zekâlar
+
+| Tür | Ne gerekir |
 | --- | --- |
-| Plan | Yalnız okur ve plan yazar |
-| Titiz | Her işlemden önce sorar |
-| Normal | İşi yapar; algıladığı silme ve kapatma işlemlerinde sorar |
-| Tam erişim | Silme dâhil sormaz; kapatmadan önce yine sorar |
+| Ücretsiz modeller | Hiçbir şey. Kotası herkesle ortaktır, dolabilir |
+| Gemini, ChatGPT, DeepSeek, Qwen hesabın | Bir kez tarayıcıdan giriş. Birden çok Gemini hesabı eklenebilir; seçtiğin hesap kullanılır |
+| API anahtarı | Google (ücretsiz), OpenAI, Groq, OpenRouter ve diğerleri |
 
-## Bilmen gerekenler
+Kendi hesabını tarayıcı girişiyle kullanmak o hizmetlerin resmî yolu değildir; hesabını kısıtlayabilirler. Instagram için de aynısı geçerlidir.
 
-- **Kota:** Hazır ücretsiz modeller ortak bir kota kullanır ve dolabilir. Kendi ücretsiz Google anahtarınla kendi sınırını kullanırsın.
-- **Gizlilik:** İsteğin ve gereken dosya içerikleri seçilen yapay zekâ hizmetine gider. Ücretsiz hizmetler bunları geliştirme için kullanabilir. Parola ya da gizli belge paylaşma.
-- **Resimler:** Ekranlardaki fotoğraflar Wikipedia ve Openverse'ten gelir; oraya yalnız konunun adı gider.
-- **Mikrofon:** Konuşman yazıya çevrilirken tarayıcının ses hizmetine (Google ya da Microsoft) gider.
-- **Telefon bağlantısı:** GitHub hesabına girebilen kişi bilgisayarına görev verebilir. İki adımlı doğrulamayı aç.
-- **Python:** Yoksa PowerShell kullanır. Excel ve grafik işlerinde Python kurulu olması daha iyi sonuç verir.
-- **Güncelleme:** Program yeni sürümü GitHub'dan denetler. Yeni sürüm varsa sol altta bir düğme çıkar; basmadan hiçbir şey indirilmez. Görevlerin ve bağladığın hesaplar kalır.
-- **Kaldırma:** Windows Ayarlar → Uygulamalar → OpenGenoX.
+## Güvenlik ve gizlilik
 
-## Hata mı buldun?
+- Kod çalışmadan önce okunur; silme, ayar, kurulum ve gönderme gibi riskli adımlar sana sorulur. Bu denetim kusursuz değildir.
+- Senin adına bir şey göndermeden önce her modda sorar.
+- Parola, anahtar ve session ID ayrı bir kutuyla istenir, bilgisayarında şifreli saklanır, yapay zekâya gönderilmez.
+- Yazdıkların ve komut çıktıları seçtiğin yapay zekânın hizmetine gider. Ücretsiz hizmetler bunları geliştirme için kullanabilir.
 
-Programın sol altındaki **Hata bildir** düğmesine bas. Teknik bilgiyi senin için hazırlar ve buradaki formu dolu açar. Göndermeden önce her satırı görüp silebilirsin; program kendiliğinden hiçbir şey göndermez. Program açılmıyorsa [formu buradan aç](https://github.com/codere1q257/OpenGenoX/issues/new?template=hata.yml).
+Başkasının hesabına ya da cihazına izinsiz girmeye yardım etmez.
 
-Bildirimler herkese açıktır. Parola, anahtar ya da kişisel bilgi yazma.
-
----
-
-OpenGenoX bağımsız bir projedir. Motor olarak açık kaynaklı [OpenCode](https://github.com/sst/opencode) programını kullanır, OpenCode ile ortaklığı yoktur. Programın kaynak kodu için henüz bir lisans seçilmedi. Kullanılan diğer projeler: [ÜÇÜNCÜ TARAFLAR](THIRD-PARTY-NOTICES.md).
+Üçüncü taraf bileşenler: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). Sorun mu var? [Hata bildir](https://github.com/codere1q257/OpenGenoX/issues/new/choose).
