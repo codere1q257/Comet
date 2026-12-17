@@ -1,71 +1,49 @@
-<p align="center"><img src="docs/logo.png" alt="Comet" width="120"></p>
+<p align="center"><img src="docs/logo.png" alt="Comet" width="180"></p>
 
-# Comet · OpenGenoX
+<h1 align="center">Comet</h1>
 
-**Yaz ya da söyle, bilgisayarında yapsın.** Comet, Windows için bir yapay zekâ ajanı. Gereken PowerShell ve Python kodunu kendisi yazar, çalıştırır, hata alırsa başka yol dener ve sonucu kontrol eder.
+<p align="center"><b>Yaz ya da söyle, bilgisayarında yapsın.</b></p>
 
-### [Windows için indir](https://github.com/codere1q257/OpenGenoX/releases/latest/download/OpenGenoX-Kurulum.exe) · [Android için indir](https://codere1q257.github.io/OpenGenoX/telefon/) · [Tanıtım sitesi](https://codere1q257.github.io/OpenGenoX/)
-
-> Bu bir **deneme sürümüdür**. Yapay zekâ hata yapabilir. Önemli dosyalarının yedeğini al ve ilk denemelerde Tam yetki modunu kullanma.
+<p align="center">
+  <a href="https://github.com/codere1q257/OpenGenoX/releases/latest/download/OpenGenoX-Kurulum.exe"><b>Windows için indir</b></a> ·
+  <a href="https://codere1q257.github.io/OpenGenoX/telefon/"><b>Android için indir</b></a> ·
+  <a href="https://codere1q257.github.io/OpenGenoX/">Site</a>
+</p>
 
 ![Comet ana ekranı](docs/ekran.png)
-
-## Kurulum
-
-1. `OpenGenoX-Kurulum.exe` dosyasını indir ve çift tıkla.
-2. **Kur** düğmesine bas. Başka program gerekmez, yönetici izni istenmez.
-3. İşini yaz.
-
-Dosya dijital imzalı değil, bu yüzden Windows "bilinmeyen yayımcı" uyarısı gösterebilir. Yalnız bu sayfadan indir. Doğrulama kodu (SHA-256) sürüm sayfasında yazıyor:
-
-```powershell
-Get-FileHash .\OpenGenoX-Kurulum.exe
-```
 
 ## Neler yapar?
 
 - "Bilgisayarım neden yavaş? Ölç, nedenini bul, düzelt"
 - "Bana sıfırdan oynanabilir bir oyun yap ve aç"
-- "Instagram'ıma gir, son mesajlarımı özetle"
 - "Bu klasörü türlerine göre düzenle, önce planı göster"
 
-**Hazır aracı yoktur.** Elinde hep açık duran bir PowerShell ve bir Python oturumu vardır; işi kodla çözer.
-
-**Yüzen Comet.** Ekranın köşesinde durur, fareyi izler. Tıkla ve yaz, dosya ya da görsel sürükleyip bırak. `Alt + Space` küçük pencereyi her yerden açar. İş bitince Windows bildirimi gelir. Tam ekran programlarda gizlenir.
+**Hep yanında.** Küçük Comet ekranın köşesinde durur, fareyi izler. `Alt + Space` ile her yerden açılır, dosya ve görsel bırakabilirsin. İş bitince haber verir.
 
 ![Yüzen Comet](docs/yuzen.png)
 
-**Canlı konuş.** Sesli sohbet; konuşurken iş de yapar. Ücretsiz Google anahtarı bağlarsan Gemini'nin kendi canlı sesiyle konuşur ve istersen ekranını görür.
+**Konuşarak da çalışır.** Söyle, hem yanıtlasın hem yapsın.
 
-**Geçici sohbet.** Bilgisayarında kaydedilmeyen sohbet.
+**Telefondan yönet.** Koltuktan yaz ya da konuş, iş bilgisayarında yapılsın. Riskli adımı telefondan onayla, ekranı gör, sesi ve müziği yönet, dosya yolla.
 
-**Terminal.** Ayarlar'dan aç, sonra herhangi bir terminalde:
+<p><img src="docs/telefon/ev.png" alt="Telefonda Comet" width="230"> <img src="docs/telefon/soru.png" alt="Telefondan onay" width="230"> <img src="docs/telefon/kumanda.png" alt="Telefondan kumanda" width="230"></p>
 
-```powershell
-comet
-```
+## Kurulum
 
-İçeride `/model`, `/mod`, `/gecici`, `/klasor`, `/kopyala`, `/ekran`. Betikte: `echo metin | comet "bunu özetle"`.
+**Windows 10 ve 11:** `OpenGenoX-Kurulum.exe` dosyasını indir, çift tıkla, **Kur**'a bas. Yönetici izni istemez.
 
-**Telefon uygulaması.** [Comet.apk](https://codere1q257.github.io/OpenGenoX/telefon/) dosyasını Android telefonuna kur, bilgisayarda Ayarlar > Telefon bölümündeki karekodu uygulamadan okut ve bilgisayardan onayla. Telefondan yazar ya da konuşursun, riskli adımları telefondan onaylarsın; ekranı görme, ses, müzik, kilit, kapatma ve dosya yollama da var. Yalnız aynı Wi-Fi'da çalışır, aradaki her şey şifrelidir. Android 8 ve üstü.
+**Android 8 ve üstü:** [Bu sayfadan](https://codere1q257.github.io/OpenGenoX/telefon/) indir ve kur. Bilgisayarda Ayarlar > Telefon > **Telefon bağla** de, çıkan kodu telefondaki Comet'ten okut, bilgisayardan onayla. İkisi aynı Wi-Fi'da olmalı.
 
-## Yapay zekâlar
+Dosyalar mağazadan gelmediği için Windows ve Android uyarı gösterebilir. Yalnız bu sayfadan indir. Doğrulama kodları [sürüm sayfasında](https://github.com/codere1q257/OpenGenoX/releases/latest).
 
-| Tür | Ne gerekir |
-| --- | --- |
-| Ücretsiz modeller | Hiçbir şey. Kotası herkesle ortaktır, dolabilir |
-| Gemini, ChatGPT, DeepSeek, Qwen hesabın | Bir kez tarayıcıdan giriş. Birden çok Gemini hesabı eklenebilir; seçtiğin hesap kullanılır |
-| API anahtarı | Google (ücretsiz), OpenAI, Groq, OpenRouter ve diğerleri |
+## Bilmen gerekenler
 
-Kendi hesabını tarayıcı girişiyle kullanmak o hizmetlerin resmî yolu değildir; hesabını kısıtlayabilirler. Instagram için de aynısı geçerlidir.
+- Bu bir **deneme sürümüdür** ve yapay zekâ hata yapabilir. Önemli dosyalarının yedeğini al.
+- Silme, ayar değiştirme, kurulum ve senin adına gönderme gibi riskli adımlar sana sorulur. Bu denetim kusursuz değildir.
+- Yazdıkların ve işin gerektirdiği bilgiler, kullanılan yapay zekâ hizmetine gider. Ücretsiz hizmetler bunları geliştirme için kullanabilir.
+- Parolalar ayrı bir kutuyla istenir, bilgisayarında şifreli saklanır, yapay zekâya gönderilmez.
+- Kendi hesabını bağlamak isteğe bağlıdır. Bağlarsan o hizmetin kuralları geçerlidir ve hesabını kısıtlayabilir.
 
-## Güvenlik ve gizlilik
+Bağımsız bir projedir; hiçbir yapay zekâ şirketiyle ortaklığı yoktur. Başkasının hesabına ya da cihazına izinsiz girmeye yardım etmez.
 
-- Kod çalışmadan önce okunur; silme, ayar, kurulum ve gönderme gibi riskli adımlar sana sorulur. Bu denetim kusursuz değildir.
-- Senin adına bir şey göndermeden önce her modda sorar.
-- Parola, anahtar ve session ID ayrı bir kutuyla istenir, bilgisayarında şifreli saklanır, yapay zekâya gönderilmez.
-- Yazdıkların ve komut çıktıları seçtiğin yapay zekânın hizmetine gider. Ücretsiz hizmetler bunları geliştirme için kullanabilir.
-
-Başkasının hesabına ya da cihazına izinsiz girmeye yardım etmez.
-
-Üçüncü taraf bileşenler: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). Sorun mu var? [Hata bildir](https://github.com/codere1q257/OpenGenoX/issues/new/choose).
+[Üçüncü taraf bileşenler](THIRD-PARTY-NOTICES.md) · [Hata bildir](https://github.com/codere1q257/OpenGenoX/issues/new/choose)

@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Comet, kişisel bilgisayar ajanınız</title>
-<meta name="description" content="Yaz ya da söyle, bilgisayarında yapsın. Comet, gereken PowerShell ve Python kodunu kendisi yazıp çalıştıran ücretsiz Windows ajanıdır.">
+<meta name="description" content="Yaz ya da söyle, bilgisayarında yapsın. Comet, Windows ve Android için ücretsiz yapay zekâ yardımcısıdır.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Comet: yaz, bilgisayarında yapsın">
-<meta property="og:description" content="PowerShell ve Python kodunu kendisi yazıp çalıştıran ücretsiz Windows ajanı.">
+<meta property="og:description" content="Windows ve Android için ücretsiz yapay zekâ yardımcısı.">
 <meta property="og:image" content="https://codere1q257.github.io/OpenGenoX/ekran.png">
 <meta property="og:url" content="https://codere1q257.github.io/OpenGenoX/">
 <meta name="twitter:card" content="summary_large_image">
@@ -29,7 +29,7 @@ a { color: #fff; text-underline-offset: 4px; }
 .in { width: min(1160px, 100% - 44px); margin-inline: auto; }
 header { position: absolute; inset: 0 0 auto; z-index: 2; }
 header .in { display: flex; align-items: center; gap: 30px; height: 74px; font: 600 17px var(--din); }
-header b { margin-right: auto; font-size: 22px; color: #fff; }
+header b { margin-right: auto; display: flex; align-items: center; gap: 12px; font-size: 22px; color: #fff; }
 header a { text-decoration: none; color: #c9c9c9; }
 header a:hover { color: #fff; text-decoration: underline; }
 
@@ -50,17 +50,16 @@ section.band { padding: clamp(72px, 10vw, 128px) 0; }
 .ekran img { display: block; width: 100%; height: auto; border: 1px solid var(--cizgi); border-radius: 8px; }
 .ust { max-width: 60ch; margin-top: 16px; color: var(--soluk); font-size: 18px; }
 
-/* Canlı örnek: istenen iş, yazılan kod, sonuç */
+/* Örnek: istenen iş ve sonuç */
 .ornek { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 0 48px; margin-top: 44px; }
 .ornek [role='tablist'] { display: grid; align-content: start; }
 .ornek [role='tab'] { padding: 15px 0 15px 18px; border: 0; border-left: 3px solid var(--cizgi); background: none; color: #a9a9a9; font: 500 18px/1.35 var(--din); text-align: left; cursor: pointer; }
 .ornek [role='tab']:hover { color: #fff; }
 .ornek [aria-selected='true'] { border-color: var(--ates); color: #fff; }
-.is { min-height: 330px; border: 1px solid var(--cizgi); border-radius: 6px; background: #070707; padding: 22px 24px; }
+.is { min-height: 240px; border: 1px solid var(--cizgi); border-radius: 6px; background: #070707; padding: 22px 24px; }
 .is .soz { color: #fff; font-size: 18px; }
 .is .soz::before { content: '› '; color: var(--ates); }
-.is pre { margin: 18px 0; padding: 14px 16px; border-left: 3px solid var(--ates); background: #101010; font: 14.5px/1.6 var(--mono); color: #ededed; white-space: pre-wrap; overflow-wrap: anywhere; }
-.is pre span { color: #8f8f8f; }
+.is .yanit { margin-top: 22px; padding-left: 18px; border-left: 3px solid var(--ates); font: 500 clamp(22px, 2.6vw, 32px)/1.35 var(--din); color: #fff; }
 
 .iki { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: 64px; align-items: center; }
 .iki img { display: block; width: 100%; height: auto; }
@@ -107,23 +106,23 @@ footer .in { display: flex; flex-wrap: wrap; gap: 10px 28px; } footer span { fle
 </style>
 </head>
 <body>
-<header><div class="in"><b>Comet</b><a href="#isler">Ne yapar</a><a href="#terminal">Terminal</a><a href="#telefon">Telefon</a><a href="#yetki">Güvenlik</a><a href="#indir">İndir</a></div></header>
+<header><div class="in"><b><img src="simge.png" alt="" width="38" height="38">Comet</b><a href="#isler">Ne yapar</a><a href="#terminal">Terminal</a><a href="#telefon">Telefon</a><a href="#yetki">Güvenlik</a><a href="#indir">İndir</a></div></header>
 <main>
 <section class="ilk">
   <div id="comet"></div>
   <div class="in">
     <h1>Yaz. Bilgisayarında yapsın.</h1>
-    <p>Comet, Windows için bir yapay zekâ ajanı. Gereken PowerShell ve Python kodunu kendisi yazar, çalıştırır, hata alırsa düzeltir.</p>
+    <p>Comet, bilgisayarını senin yerine kullanan yapay zekâ. Ne istediğini söyle, gerisini o halletsin.</p>
     <a class="dugme" href="https://github.com/codere1q257/OpenGenoX/releases/latest/download/OpenGenoX-Kurulum.exe">Windows için indir</a> <a class="dugme ikinci" href="telefon/">Android için indir</a>
     <small>Ücretsiz. Windows 10 ve 11. Başlamak için hesap gerekmez. Android uygulaması bilgisayardaki Comet’e bağlanır.</small>
   </div>
 </section>
 
-<section class="band ekran"><div class="in"><img src="ekran.png" width="1440" height="880" alt="Comet'in ana ekranı: karelerden oluşan Comet, yazı kutusu ve örnek görevler"></div></section>
+<section class="band ekran"><div class="in"><img src="ekran.png" width="1208" height="880" alt="Comet'in ana ekranı: karelerden oluşan Comet, yazı kutusu ve örnek görevler"></div></section>
 
 <section class="band" id="isler" style="padding-top:0"><div class="in">
-  <h2>Hazır düğme aramaz, kodunu yazar</h2>
-  <p class="ust">Elinde hep açık duran bir PowerShell ve bir Python var. Windows’ta kodla yapılabilen iş onun işi.</p>
+  <h2>Söyle, yapsın</h2>
+  <p class="ust">Soru da sorabilirsin, iş de yaptırabilirsin.</p>
   <div class="ornek"><div role="tablist" aria-label="Örnek görevler" id="sekme"></div><div class="is" role="tabpanel" id="is" aria-live="polite"></div></div>
   <p class="ust" style="font-size:15.5px">Geliştirme sırasındaki gerçek denemelerden kısaltıldı. Süre ve adımlar seçtiğin yapay zekâya göre değişir.</p>
 </div></section>
@@ -143,17 +142,17 @@ footer .in { display: flex; flex-wrap: wrap; gap: 10px 28px; } footer span { fle
 </div></section>
 
 <section class="band" id="terminal"><div class="in">
-  <h2>Terminalde de aynı Comet</h2>
-  <p class="ust">Ayarlar’dan aç, herhangi bir terminale <kbd>comet</kbd> yaz. Orada 0 ve 1 rakamlarıyla çizilir, kodu çerçeve içinde gösterir, <kbd>Ctrl + C</kbd> ile işi durdurur.</p>
-  <div class="term"><pre id="cizim" aria-hidden="true"></pre><p class="yaz"><i>comet ›</i> en çok bellek yiyen üç programı göster<br><i>comet ›</i> /model gemini 2<br><i>comet ›</i> /gecici</p></div>
+  <h2>Terminal sevenlere</h2>
+  <p class="ust">Ayarlar’dan aç, herhangi bir terminale <kbd>comet</kbd> yaz. Aynı Comet, 0 ve 1 rakamlarıyla karşına çıkar.</p>
+  <div class="term"><pre id="cizim" aria-hidden="true"></pre><p class="yaz"><i>comet ›</i> en çok bellek yiyen üç programı göster<br><i>comet ›</i> /gecici</p></div>
 </div></section>
 
 <section class="band" style="background:#080808"><div class="in iki">
   <div>
     <h2>Konuşarak da çalışır</h2>
-    <p class="ust">Canlı konuş ekranında konuşursun, o da konuşarak yanıtlar ve işi yapar. Ücretsiz Google anahtarını bağlarsan Gemini’nin kendi canlı sesi açılır: sözünü kesebilirsin, istersen ekranını da görür.</p>
+    <p class="ust">Konuş, o da konuşarak yanıtlasın ve işi yapsın.</p>
   </div>
-  <img src="canli.png" width="1440" height="880" style="border:1px solid var(--cizgi);border-radius:8px" alt="Canlı konuşma ekranı: büyük Comet ve konuşmayı başlat düğmesi" loading="lazy">
+  <img src="canli.png" width="1208" height="620" style="border:1px solid var(--cizgi);border-radius:8px" alt="Canlı konuşma ekranı: büyük Comet ve konuşmayı başlat düğmesi" loading="lazy">
 </div></section>
 
 <section class="band" id="telefon"><div class="in iki">
@@ -173,10 +172,10 @@ footer .in { display: flex; flex-wrap: wrap; gap: 10px 28px; } footer span { fle
 
 <section class="band" id="yetki" style="background:#080808"><div class="in">
   <h2>Ne kadar serbest olacağı sende</h2>
-  <p class="ust">Comet kodu çalıştırmadan önce okur. Silme, ayar değiştirme, program kurma ve senin adına gönderme gibi adımları tanıyınca durup sorar.</p>
+  <p class="ust">Silme, ayar değiştirme, program kurma ve senin adına gönderme gibi adımlarda durup sorar.</p>
   <div class="yetki">
     <div><h3>Yalnız plan</h3><p>Hiçbir şeyi değiştirmez. Bakar ve ne yapacağını yazar.</p></div>
-    <div><h3>Her adımı sorar</h3><p>Çalışmadan önce her kodu görürsün.</p></div>
+    <div><h3>Her adımı sorar</h3><p>Ne yapacağını görür, sonra izin verirsin.</p></div>
     <div><h3>Riskliyi sorar</h3><p>Okuma ve üretme serbest, riskli adım sana sorulur.</p></div>
     <div><h3>Tam yetki</h3><p>Sormadan yapar. Disk silme ve senin adına gönderme yine sorulur.</p></div>
   </div>
@@ -197,35 +196,33 @@ footer .in { display: flex; flex-wrap: wrap; gap: 10px 28px; } footer span { fle
 <section class="band"><div class="in">
   <h2>Merak edilenler</h2>
   <div style="margin-top:26px">
-    <details open><summary>Ücretli mi?</summary><p>Hayır. Girişsiz gelen ücretsiz modellerin herkesin paylaştığı günlük bir kotası var ve dolabiliyor. Kendi Gemini, ChatGPT, DeepSeek ya da Qwen hesabını bağlayabilir, birden çok Gemini hesabı arasında geçebilirsin.</p></details>
-    <details><summary>Yazdıklarım nereye gidiyor?</summary><p>İstediğin iş ve gereken komut çıktıları, seçtiğin yapay zekânın hizmetine gider. Ücretsiz hizmetler bunları geliştirme için kullanabilir. Geçici sohbet bilgisayarında kaydedilmez. Hesap bağlantıların bilgisayarında kalır.</p></details>
-    <details><summary>Hesabım bundan zarar görür mü?</summary><p>Kendi hesabını tarayıcı girişiyle bağlamak o hizmetlerin resmî yolu değildir ve hesabını kısıtlama hakları vardır. Comet istekleri kısa ve seyrek tutar, ama riski sıfırlamaz. Resmî yol, ücretsiz Google anahtarıdır.</p></details>
-    <details><summary>Ne kadar hızlı?</summary><p>Gemini ile basit bir iş denemelerde çoğunlukla 3 ile 15 saniye arasında sürdü. Çok adımlı işler daha uzun sürer.</p></details>
-    <details><summary>Nasıl kaldırırım?</summary><p>Windows ayarlarından, Yüklü uygulamalar bölümünden. Sohbetlerin ve ayarların kullanıcı klasöründeki .gemini-terminal içinde kalır; istersen onu da silersin.</p></details>
+    <details open><summary>Ücretli mi?</summary><p>Hayır. Kurduğun gibi, hesap açmadan kullanmaya başlarsın. Ücretsiz kullanımın günlük bir sınırı var ve dolabiliyor.</p></details>
+    <details><summary>Yazdıklarım nereye gidiyor?</summary><p>İstediğin iş ve işin gerektirdiği bilgiler, kullanılan yapay zekâ hizmetine gider. Ücretsiz hizmetler bunları geliştirme için kullanabilir. Geçici sohbet bilgisayarında kaydedilmez.</p></details>
+    <details><summary>Hesap bağlamam gerekir mi?</summary><p>Hayır, isteğe bağlıdır. Kendi hesabını bağlarsan o hizmetin kuralları geçerlidir ve hesabını kısıtlayabilir.</p></details>
+    <details><summary>Ne kadar hızlı?</summary><p>Basit bir iş denemelerde çoğunlukla 3 ile 15 saniye arasında sürdü. Büyük işler daha uzun sürer.</p></details>
+    <details><summary>Nasıl kaldırırım?</summary><p>Windows ayarlarından, Yüklü uygulamalar bölümünden. Sohbetlerin ve ayarların bilgisayarında kalır; silmek istersen önce Ayarlar, Gizlilik bölümünden ayar klasörünü aç.</p></details>
   </div>
 </div></section>
 </main>
-<footer><div class="in"><span>Comet, OpenGenoX projesinin yapay zekâsıdır. Bağımsız bir projedir; Google, OpenAI ya da OpenCode ile ortaklığı yoktur. Ücretsiz modellere açık kaynaklı OpenCode programı üzerinden bağlanır.</span><a href="https://github.com/codere1q257/OpenGenoX">GitHub</a><a href="https://github.com/codere1q257/OpenGenoX/issues">Hata bildir</a></div></footer>
+<footer><div class="in"><span>Comet, OpenGenoX projesinin yapay zekâsıdır. Bağımsız bir projedir; hiçbir yapay zekâ şirketiyle ortaklığı yoktur.</span><a href="https://github.com/codere1q257/OpenGenoX">GitHub</a><a href="https://github.com/codere1q257/OpenGenoX/issues">Hata bildir</a></div></footer>
 
 <script src="varlik.js"></script>
 <script>
 // Sayfadaki Comet, programdakiyle aynı çizimdir.
 const comet = window.Comet.make(document.getElementById('comet'), { cells: innerWidth < 860 ? 54 : 74 });
 const ISLER = [
-  ['Ses kaçta?', 'ses yüzde kaç', 'from pycaw.pycaw import AudioUtilities\nses = AudioUtilities.GetSpeakers().EndpointVolume\nprint(round(ses.GetMasterVolumeLevelScalar() * 100))', '85', 'Sistem sesi şu an yüzde 85.'],
-  ['En büyük dosyalar', 'masaüstümde en büyük üç dosya hangisi', 'Get-ChildItem $masaustu -File |\n  Sort-Object Length -Descending |\n  Select-Object -First 3 Name, Length', '3 satır', 'En büyüğü 1,44 MB’lık bir web sayfası. İstersen üçünün de ne işe yaradığına bakarım.'],
-  ['Küçük bir oyun', 'oynanabilir bir yılan oyunu yap', 'Set-Content "$klasor\\index.html" $html -Encoding UTF8\nnode --check $betik', 'sözdizimi doğru', 'Oyun hazır. Ok tuşlarıyla oynanıyor, P ile duruyor.'],
-  ['Silmeden önce sor', 'şu dosyayı sil', 'Remove-Item "$masaustu\\eski.txt"', 'Dosya ya da kayıt siler. Yapılsın mı?', 'Hayır dedin, dosya yerinde duruyor.'],
+  ['Ses kaçta?', 'ses yüzde kaç', 'Sistem sesi şu an yüzde 85.'],
+  ['En büyük dosyalar', 'masaüstümde en büyük üç dosya hangisi', 'En büyüğü 1,44 MB’lık bir web sayfası. İstersen üçünün de ne işe yaradığına bakarım.'],
+  ['Küçük bir oyun', 'oynanabilir bir yılan oyunu yap', 'Oyun hazır. Ok tuşlarıyla oynanıyor, P ile duruyor.'],
+  ['Silmeden önce sor', 'şu dosyayı sil', 'Bu dosyayı siler. Yapılsın mı? Hayır dersen dosya yerinde kalır.'],
 ];
 const tabs = document.getElementById('sekme');
 const panel = document.getElementById('is');
 const el = (tag, text, cls) => Object.assign(document.createElement(tag), { textContent: text, className: cls || '' });
 function show(at) {
-  const [, ask, code, out, end] = ISLER[at];
+  const [, ask, end] = ISLER[at];
   [...tabs.children].forEach((node, n) => { node.setAttribute('aria-selected', n === at); node.tabIndex = n === at ? 0 : -1; });
-  const pre = el('pre', code + '\n\n');
-  pre.append(el('span', out));
-  panel.replaceChildren(el('p', ask, 'soz'), pre, el('p', end));
+  panel.replaceChildren(el('p', ask, 'soz'), el('p', end, 'yanit'));
   comet.set('calis', 1400);
 }
 ISLER.forEach(([name], at) => {
