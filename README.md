@@ -30,13 +30,7 @@
 
 ## Kurulum
 
-**Windows 10 ve 11, en kolay yol:** PowerShell aç, şu satırı yapıştır, Enter. İndirir, doğrular, kurar ve açar; Windows uyarısı çıkmaz.
-
-```powershell
-irm https://codere1q257.github.io/Comet/kur.txt | iex
-```
-
-Ya da `Comet-Kurulum.exe` dosyasını indir, çift tıkla, **Kur**'a bas. Python, `comet` komutu ve doğal ses programla birlikte hazırlanır. Açılınca Comet Gemini'ye bağlanmak isteyip istemediğini sorar; Google hesabınla bir kez giriş yaparsın.
+**Windows 10 ve 11:** `Comet-Kurulum.exe` dosyasını indir, çift tıkla, **Kur**'a bas. Açılınca Comet Gemini'ye bağlanmak isteyip istemediğini sorar; Google hesabınla bir kez giriş yaparsın.
 
 **Android 8 ve üstü:** [Bu sayfadan](https://codere1q257.github.io/Comet/telefon/) indir ve kur. Bilgisayarda Ayarlar > Telefon > **Telefon bağla** de, çıkan kodu telefondaki Comet'ten okut, bilgisayardan onayla. İkisi aynı Wi-Fi'da olmalı.
 

@@ -83,13 +83,7 @@ kbd { padding: 2px 9px; border: 1px solid #555; border-radius: 4px; font: 15px v
 .kur li { counter-increment: a; }
 .kur li::before { content: counter(a); display: block; font: 700 64px/1 var(--din); color: #000; margin-bottom: 10px; }
 .kur .dugme { background: #000; color: #fff; } .kur .dugme:hover { background: #221006; }
-.kur a:not(.dugme) { color: #000; }
-.kolay { margin: 34px 0 8px; padding: 22px 24px; border-radius: 8px; background: #000; color: #cfcfcf; max-width: 760px; }
-.kolay h3 { color: #fff; } .kolay p { margin: 8px 0 14px; font-size: 16px; } .kolay b { color: #fff; }
-.kolay__satir { display: flex; gap: 10px; align-items: stretch; }
-.kolay code { flex: 1; min-width: 0; padding: 12px 14px; border: 1px solid #333; border-radius: 4px; font: 15px var(--mono); color: var(--ates2); overflow-x: auto; white-space: nowrap; }
-.kolay button { padding: 0 18px; border: 0; border-radius: 4px; background: var(--ates); color: #000; font: 700 16px var(--din); cursor: pointer; }
-.kolay button:hover { background: var(--ates2); } .kur .not { margin-top: 18px; max-width: 72ch; font-size: 16px; }
+.kur a:not(.dugme) { color: #000; } .kur .not { margin-top: 18px; max-width: 72ch; font-size: 16px; }
 
 details { border-bottom: 1px solid var(--cizgi); }
 summary { display: flex; justify-content: space-between; gap: 20px; padding: 20px 0; cursor: pointer; list-style: none; font: 600 20px/1.35 var(--din); color: #fff; }
@@ -138,7 +132,7 @@ main, footer, header { position: relative; z-index: 1; }
     <h1>Yaz. Bilgisayarında yapsın.</h1>
     <p>Comet, bilgisayarını senin yerine kullanan yapay zekâ. Ne istediğini söyle, gerisini o halletsin.</p>
     <a class="dugme" href="https://github.com/codere1q257/Comet/releases/latest/download/Comet-Kurulum.exe">Windows için indir</a> <a class="dugme ikinci" href="telefon/">Android için indir</a>
-    <small>Ücretsiz. Windows 10 ve 11. Başlamak için hesap gerekmez. <a href="#indir">Uyarısız tek satırla kur</a></small>
+    <small>Ücretsiz. Windows 10 ve 11. Başlamak için hesap gerekmez. Android uygulaması bilgisayardaki Comet’e bağlanır.</small>
   </div>
 </section>
 
@@ -213,13 +207,8 @@ main, footer, header { position: relative; z-index: 1; }
     <li><h3>Çift tıkla, Kur’a bas</h3><p>Yönetici izni istemez, masaüstüne kısayol ekler.</p></li>
     <li><h3>Yaz</h3><p>“Bilgisayarım neden yavaş? Ölç, düzelt” iyi bir başlangıç.</p></li>
   </ol>
-  <a class="dugme" href="https://github.com/codere1q257/Comet/releases/latest/download/Comet-Kurulum.exe">Sürüm 3.3.2’yi indir</a>
-  <div class="kolay">
-    <h3>En kolay yol: tek satır</h3>
-    <p>Windows tuşuna bas, <b>PowerShell</b> yaz ve aç. Aşağıdaki satırı yapıştırıp Enter’a bas. Comet indirilir, doğrulanır, kurulur ve açılır; Windows uyarısı çıkmaz.</p>
-    <div class="kolay__satir"><code id="komut">irm https://codere1q257.github.io/Comet/kur.txt | iex</code><button type="button" id="kopyala">Kopyala</button></div>
-  </div>
-  <p class="not">Yaklaşık 150 MB, 64 bit Windows 10 ve 11. Dosya mağazadan gelmediği ve dijital imzası olmadığı için Windows “bilgisayarınız korundu” diyebilir: “Ek bilgi”ye, sonra “Yine de çalıştır”a bas. <a href="https://github.com/codere1q257/Comet/releases/latest">Doğrulama kodu ve sürüm notları</a></p>
+  <a class="dugme" href="https://github.com/codere1q257/Comet/releases/latest/download/Comet-Kurulum.exe">Sürüm 3.3.0’ı indir</a>
+  <p class="not">Yaklaşık 133 MB, 64 bit Windows 10 ve 11. Dosya mağazadan gelmediği ve dijital imzası olmadığı için Windows “bilgisayarınız korundu” diyebilir: “Ek bilgi”ye, sonra “Yine de çalıştır”a bas. <a href="https://github.com/codere1q257/Comet/releases/latest">Doğrulama kodu ve sürüm notları</a></p>
 </div></section>
 
 <section class="band"><div class="in">
@@ -289,13 +278,6 @@ comet.set('bekle');
     seen.observe(node);
   }
 }
-// Kurulum satırını kopyala.
-document.getElementById('kopyala').addEventListener('click', async (event) => {
-  await navigator.clipboard.writeText(document.getElementById('komut').textContent).catch(() => {});
-  event.target.textContent = 'Kopyalandı';
-  window.Efekt.burst(event.clientX, event.clientY, { count: 30 });
-  setTimeout(() => (event.target.textContent = 'Kopyala'), 2000);
-});
 // İndir düğmesine basınca kıvılcım.
 for (const node of document.querySelectorAll('.dugme')) node.addEventListener('click', (event) => window.Efekt.burst(event.clientX, event.clientY, { count: 40, spread: 1.6 }));
 // Terminal bölümü: aynı gövde, kareler yerine rakamlarla.

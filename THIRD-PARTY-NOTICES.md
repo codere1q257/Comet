@@ -82,7 +82,3 @@ Doğal ses isteğe bağlıdır. Kullanıcı istediğinde kendi bilgisayarına in
 
 Apache License 2.0. Android uygulamasında QR kodu okur. Copyright ZXing authors. https://github.com/zxing/zxing
 Lisans metni: https://www.apache.org/licenses/LICENSE-2.0
-
-## Python
-
-Python Software Foundation License. Comet ile birlikte gelir, kullanıcı klasörüne kopyalanır. Copyright Python Software Foundation. https://docs.python.org/3/license.html
