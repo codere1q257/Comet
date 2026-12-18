@@ -1,0 +1,29 @@
+# Comet kurulumu: son sürümü GitHub'dan indirir, doğrulama koduyla denetler, kurar ve açar.
+# Kullanım (PowerShell): irm https://codere1q257.github.io/Comet/kur.txt | iex
+$ErrorActionPreference = 'Stop'
+$ProgressPreference = 'SilentlyContinue'
+[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+Write-Host ''
+Write-Host '  COMET' -ForegroundColor DarkYellow
+Write-Host '  Son sürüm aranıyor...'
+$surum = Invoke-RestMethod 'https://api.github.com/repos/codere1q257/Comet/releases/latest' -Headers @{ 'User-Agent' = 'Comet' }
+$exe = $surum.assets | Where-Object { $_.name -eq 'Comet-Kurulum.exe' }
+$ozet = $surum.assets | Where-Object { $_.name -eq 'Comet-Kurulum.exe.sha256' }
+if (-not $exe -or -not $ozet) { throw 'Kurulum dosyası bulunamadı.' }
+$beklenen = ([string](Invoke-RestMethod $ozet.browser_download_url -Headers @{ 'User-Agent' = 'Comet' })).Trim().Substring(0, 64).ToUpperInvariant()
+$dosya = Join-Path $env:TEMP 'Comet-Kurulum.exe'
+Write-Host "  Comet $($surum.tag_name) indiriliyor ($([math]::Round($exe.size / 1MB)) MB)..."
+Invoke-WebRequest $exe.browser_download_url -OutFile $dosya -UseBasicParsing -Headers @{ 'User-Agent' = 'Comet' }
+if ((Get-FileHash $dosya -Algorithm SHA256).Hash -ne $beklenen) {
+  Remove-Item $dosya -Force
+  throw 'İnen dosya doğrulanamadı, kurulmadı. Yeniden dene.'
+}
+Write-Host '  Doğrulandı, kuruluyor...'
+if ($env:COMET_DENEME -eq '1') { Remove-Item $dosya -Force; Write-Host '  Deneme: kurulum atlandı.'; return }
+$p = Start-Process $dosya -ArgumentList '/sessiz' -Wait -PassThru
+Remove-Item $dosya -Force -ErrorAction SilentlyContinue
+if ($p.ExitCode -ne 0) { throw 'Kurulum tamamlanamadı.' }
+$kayit = Get-ItemProperty 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\OpenGenoX' -ErrorAction SilentlyContinue
+$yer = if ($kayit.InstallLocation) { $kayit.InstallLocation } else { Join-Path $env:LOCALAPPDATA 'Programs\Comet' }
+Write-Host '  Comet kuruldu. Masaüstünde kısayolu var; şimdi açılıyor.' -ForegroundColor Green
+Start-Process (Join-Path $yer 'Comet.exe') -WorkingDirectory $yer
