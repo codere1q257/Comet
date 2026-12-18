@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Comet, kişisel bilgisayar ajanınız</title>
+<title>Comet: yaz, bilgisayarında yapsın</title>
 <meta name="description" content="Yaz ya da söyle, bilgisayarında yapsın. Comet, Windows ve Android için ücretsiz yapay zekâ yardımcısıdır.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Comet: yaz, bilgisayarında yapsın">
 <meta property="og:description" content="Windows ve Android için ücretsiz yapay zekâ yardımcısı.">
-<meta property="og:image" content="https://codere1q257.github.io/OpenGenoX/ekran.png">
-<meta property="og:url" content="https://codere1q257.github.io/OpenGenoX/">
+<meta property="og:image" content="https://codere1q257.github.io/Comet/ekran.png">
+<meta property="og:url" content="https://codere1q257.github.io/Comet/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000">
 <link rel="icon" type="image/png" href="simge.png">
@@ -93,6 +93,23 @@ details p { max-width: 70ch; padding-bottom: 22px; color: var(--soluk); }
 footer { padding: 34px 0 46px; border-top: 1px solid var(--cizgi); font-size: 15px; color: var(--soluk); }
 footer .in { display: flex; flex-wrap: wrap; gap: 10px 28px; } footer span { flex: 1 1 420px; }
 
+/* Açılış: programdaki gibi 0 ve 1'ler çekirdeğe çöker, Comet doğar. */
+.acilis { position: fixed; inset: 0; z-index: 60; background: rgb(0 0 0 / calc(1 - var(--git, 0))); text-align: center; pointer-events: none; }
+.acilis canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.acilis h1 { position: absolute; left: 0; right: 0; top: 68%; max-width: none; font-size: clamp(48px, 8vw, 96px); letter-spacing: .14em; text-indent: .14em; opacity: calc(1 - var(--git, 0) * 3); }
+.acilis p { position: absolute; left: 0; right: 0; top: calc(68% + clamp(60px, 9vw, 110px)); color: var(--ates2); opacity: calc(1 - var(--git, 0) * 3); }
+/* Kaydırınca beliren bölümler, düğme dalgası, kıvılcımlar, fareyi izleyen ışık. */
+.belir { opacity: 0; transform: translateY(34px); transition: opacity .8s cubic-bezier(.2, .8, .2, 1), transform .8s cubic-bezier(.2, .8, .2, 1); }
+.belir.gorundu { opacity: 1; transform: none; }
+.kivilcim { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 50; }
+.dugme { position: relative; overflow: hidden; transition: background .15s, box-shadow .25s, transform .15s; }
+.dugme:hover { box-shadow: 0 10px 40px rgb(255 122 46 / 40%); transform: translateY(-2px); }
+.dalga { position: absolute; border-radius: 50%; background: radial-gradient(circle, rgb(255 255 255 / 45%), transparent 60%); transform: scale(0); animation: dalga .6s cubic-bezier(.2, .8, .2, 1) forwards; pointer-events: none; }
+@keyframes dalga { to { transform: scale(1); opacity: 0; } }
+body::before { content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 0; background: radial-gradient(circle at center, #3a2414 1.1px, transparent 1.6px) 0 0 / 22px 22px; -webkit-mask-image: radial-gradient(300px circle at var(--fx, -999px) var(--fy, -999px), #000, transparent); mask-image: radial-gradient(300px circle at var(--fx, -999px) var(--fy, -999px), #000, transparent); }
+main, footer, header { position: relative; z-index: 1; }
+.ekran img, .iki img, .tel img { transition: transform .5s cubic-bezier(.2, .8, .2, 1), box-shadow .5s; }
+.ekran img:hover, .tel img:hover { transform: translateY(-6px); box-shadow: 0 30px 90px rgb(255 122 46 / 16%); }
 @media (max-width: 860px) {
   #comet { inset: 40px 0 auto; height: 56svh; opacity: .9; }
   .ilk .in { padding-top: 50svh; padding-bottom: 48px; }
@@ -102,10 +119,11 @@ footer .in { display: flex; flex-wrap: wrap; gap: 10px 28px; } footer span { fle
   .kur ol { grid-template-columns: minmax(0, 1fr); gap: 24px; }
 }
 @media (max-width: 520px) { .yetki { grid-template-columns: 1fr; } .yetki div + div { border-left: 0; padding-left: 0; } .dugme { width: 100%; justify-content: center; } .ikinci { margin: 12px 0 0; } }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .belir { opacity: 1; transform: none; } .acilis { display: none; } }
 </style>
 </head>
 <body>
+<div class="acilis" id="acilis" aria-hidden="true"><canvas></canvas><h1></h1><p></p></div>
 <header><div class="in"><b><img src="simge.png" alt="" width="38" height="38">Comet</b><a href="#isler">Ne yapar</a><a href="#terminal">Terminal</a><a href="#telefon">Telefon</a><a href="#yetki">Güvenlik</a><a href="#indir">İndir</a></div></header>
 <main>
 <section class="ilk">
@@ -113,12 +131,12 @@ footer .in { display: flex; flex-wrap: wrap; gap: 10px 28px; } footer span { fle
   <div class="in">
     <h1>Yaz. Bilgisayarında yapsın.</h1>
     <p>Comet, bilgisayarını senin yerine kullanan yapay zekâ. Ne istediğini söyle, gerisini o halletsin.</p>
-    <a class="dugme" href="https://github.com/codere1q257/OpenGenoX/releases/latest/download/OpenGenoX-Kurulum.exe">Windows için indir</a> <a class="dugme ikinci" href="telefon/">Android için indir</a>
+    <a class="dugme" href="https://github.com/codere1q257/Comet/releases/latest/download/Comet-Kurulum.exe">Windows için indir</a> <a class="dugme ikinci" href="telefon/">Android için indir</a>
     <small>Ücretsiz. Windows 10 ve 11. Başlamak için hesap gerekmez. Android uygulaması bilgisayardaki Comet’e bağlanır.</small>
   </div>
 </section>
 
-<section class="band ekran"><div class="in"><img src="ekran.png" width="1208" height="880" alt="Comet'in ana ekranı: karelerden oluşan Comet, yazı kutusu ve örnek görevler"></div></section>
+<section class="band ekran"><div class="in"><img src="ekran.png" width="1440" height="880" alt="Comet'in ana ekranı: karelerden oluşan Comet, yazı kutusu ve örnek görevler"></div></section>
 
 <section class="band" id="isler" style="padding-top:0"><div class="in">
   <h2>Söyle, yapsın</h2>
@@ -189,8 +207,8 @@ footer .in { display: flex; flex-wrap: wrap; gap: 10px 28px; } footer span { fle
     <li><h3>Çift tıkla, Kur’a bas</h3><p>Yönetici izni istemez, masaüstüne kısayol ekler.</p></li>
     <li><h3>Yaz</h3><p>“Bilgisayarım neden yavaş? Ölç, düzelt” iyi bir başlangıç.</p></li>
   </ol>
-  <a class="dugme" href="https://github.com/codere1q257/OpenGenoX/releases/latest/download/OpenGenoX-Kurulum.exe">Sürüm 3.2.0’ı indir</a>
-  <p class="not">Yaklaşık 133 MB, 64 bit Windows 10 ve 11. Bu bir deneme sürümü. Dosya dijital imzalı olmadığı için Windows uyarı gösterebilir. <a href="https://github.com/codere1q257/OpenGenoX/releases/latest">Doğrulama kodu ve sürüm notları</a></p>
+  <a class="dugme" href="https://github.com/codere1q257/Comet/releases/latest/download/Comet-Kurulum.exe">Sürüm 3.3.0’ı indir</a>
+  <p class="not">Yaklaşık 133 MB, 64 bit Windows 10 ve 11. Dosya mağazadan gelmediği ve dijital imzası olmadığı için Windows “bilgisayarınız korundu” diyebilir: “Ek bilgi”ye, sonra “Yine de çalıştır”a bas. <a href="https://github.com/codere1q257/Comet/releases/latest">Doğrulama kodu ve sürüm notları</a></p>
 </div></section>
 
 <section class="band"><div class="in">
@@ -204,9 +222,10 @@ footer .in { display: flex; flex-wrap: wrap; gap: 10px 28px; } footer span { fle
   </div>
 </div></section>
 </main>
-<footer><div class="in"><span>Comet, OpenGenoX projesinin yapay zekâsıdır. Bağımsız bir projedir; hiçbir yapay zekâ şirketiyle ortaklığı yoktur.</span><a href="https://github.com/codere1q257/OpenGenoX">GitHub</a><a href="https://github.com/codere1q257/OpenGenoX/issues">Hata bildir</a></div></footer>
+<footer><div class="in"><span>Comet bağımsız bir projedir; hiçbir yapay zekâ şirketiyle ortaklığı yoktur.</span><a href="https://github.com/codere1q257/Comet">GitHub</a><a href="https://github.com/codere1q257/Comet/issues">Hata bildir</a></div></footer>
 
 <script src="varlik.js"></script>
+<script src="efekt.js"></script>
 <script>
 // Sayfadaki Comet, programdakiyle aynı çizimdir.
 const comet = window.Comet.make(document.getElementById('comet'), { cells: innerWidth < 860 ? 54 : 74 });
@@ -241,6 +260,26 @@ tabs.addEventListener('keydown', (event) => {
 });
 show(0);
 comet.set('bekle');
+// Açılış bir kez oynar; dokununca ya da bir tuşa basınca geçilir.
+{
+  const root = document.getElementById('acilis');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || sessionStorage.getItem('acildi')) root.remove();
+  else {
+    try { sessionStorage.setItem('acildi', '1'); } catch {}
+    addEventListener('pointerdown', () => root.isConnected && root.remove(), { once: true });
+    window.Comet.intro({ root, target: document.getElementById('comet') }).then(() => comet.set('bitti', 1400));
+  }
+}
+// Bölümler kaydırdıkça belirir.
+{
+  const seen = new IntersectionObserver((list) => list.forEach((one) => one.isIntersecting && (one.target.classList.add('gorundu'), seen.unobserve(one.target))), { threshold: 0.12 });
+  for (const node of document.querySelectorAll('section.band .in > *, .yetki > div, .liste li, details')) {
+    node.classList.add('belir');
+    seen.observe(node);
+  }
+}
+// İndir düğmesine basınca kıvılcım.
+for (const node of document.querySelectorAll('.dugme')) node.addEventListener('click', (event) => window.Efekt.burst(event.clientX, event.clientY, { count: 40, spread: 1.6 }));
 // Terminal bölümü: aynı gövde, kareler yerine rakamlarla.
 {
   const art = document.getElementById('cizim');

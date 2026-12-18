@@ -5,9 +5,9 @@
 <p align="center"><b>Yaz ya da söyle, bilgisayarında yapsın.</b></p>
 
 <p align="center">
-  <a href="https://github.com/codere1q257/OpenGenoX/releases/latest/download/OpenGenoX-Kurulum.exe"><b>Windows için indir</b></a> ·
-  <a href="https://codere1q257.github.io/OpenGenoX/telefon/"><b>Android için indir</b></a> ·
-  <a href="https://codere1q257.github.io/OpenGenoX/">Site</a>
+  <a href="https://github.com/codere1q257/Comet/releases/latest/download/Comet-Kurulum.exe"><b>Windows için indir</b></a> ·
+  <a href="https://codere1q257.github.io/Comet/telefon/"><b>Android için indir</b></a> ·
+  <a href="https://codere1q257.github.io/Comet/">Site</a>
 </p>
 
 ![Comet ana ekranı](docs/ekran.png)
@@ -30,11 +30,11 @@
 
 ## Kurulum
 
-**Windows 10 ve 11:** `OpenGenoX-Kurulum.exe` dosyasını indir, çift tıkla, **Kur**'a bas. Yönetici izni istemez.
+**Windows 10 ve 11:** `Comet-Kurulum.exe` dosyasını indir, çift tıkla, **Kur**'a bas. Açılınca Comet Gemini'ye bağlanmak isteyip istemediğini sorar; Google hesabınla bir kez giriş yaparsın.
 
-**Android 8 ve üstü:** [Bu sayfadan](https://codere1q257.github.io/OpenGenoX/telefon/) indir ve kur. Bilgisayarda Ayarlar > Telefon > **Telefon bağla** de, çıkan kodu telefondaki Comet'ten okut, bilgisayardan onayla. İkisi aynı Wi-Fi'da olmalı.
+**Android 8 ve üstü:** [Bu sayfadan](https://codere1q257.github.io/Comet/telefon/) indir ve kur. Bilgisayarda Ayarlar > Telefon > **Telefon bağla** de, çıkan kodu telefondaki Comet'ten okut, bilgisayardan onayla. İkisi aynı Wi-Fi'da olmalı.
 
-Dosyalar mağazadan gelmediği için Windows ve Android uyarı gösterebilir. Yalnız bu sayfadan indir. Doğrulama kodları [sürüm sayfasında](https://github.com/codere1q257/OpenGenoX/releases/latest).
+Dosyalar mağazadan gelmediği için Windows ve Android uyarı gösterebilir. Yalnız bu sayfadan indir. Doğrulama kodları [sürüm sayfasında](https://github.com/codere1q257/Comet/releases/latest).
 
 ## Bilmen gerekenler
 
@@ -46,4 +46,4 @@ Dosyalar mağazadan gelmediği için Windows ve Android uyarı gösterebilir. Ya
 
 Bağımsız bir projedir; hiçbir yapay zekâ şirketiyle ortaklığı yoktur. Başkasının hesabına ya da cihazına izinsiz girmeye yardım etmez.
 
-[Üçüncü taraf bileşenler](THIRD-PARTY-NOTICES.md) · [Hata bildir](https://github.com/codere1q257/OpenGenoX/issues/new/choose)
+[Üçüncü taraf bileşenler](THIRD-PARTY-NOTICES.md) · [Hata bildir](https://github.com/codere1q257/Comet/issues/new/choose)
