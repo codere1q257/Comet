@@ -2,6 +2,8 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Comet’i telefonuna indir</title>
 <meta name="description" content="Comet’in Android uygulaması. Telefondan yaz ya da konuş, işi bilgisayarın yapsın.">
@@ -74,10 +76,6 @@ li b { display: block; font-size: 20px; font-weight: 600; margin-bottom: 4px; }
 </main>
 <script src="../varlik.js"></script>
 <script src="../efekt.js"></script>
-<script>
-const comet = window.Comet.make(document.getElementById('comet'), { cells: 52 });
-comet.set('bitti', 1600);
-document.querySelector('.dugme').addEventListener('click', (event) => window.Efekt.burst(event.clientX, event.clientY, { count: 40, spread: 1.6 }));
-</script>
+<script src="telefon.js"></script>
 </body>
 </html>
